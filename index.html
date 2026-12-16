@@ -28,8 +28,10 @@
 
 
 function clickButton() {
-    const random = Math.floor(Math.random() * 2);
-    random === 1 ? document.getElementById("result").innerText = "heads" : document.getElementById("result").innerText = "tails";
+    // const random = Math.floor(Math.random() * 2);
+    // random === 1 ? document.getElementById("result").innerText = "heads" : document.getElementById("result").innerText = "tails";
+    const result = Math.random() < 0.5 ? "Heads" : "Tails";
+    document.querySelector("#result").textContent = result;
 }
 </script>
 </html>
