@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flip The Coin</title>
+    <link rel="stylesheet" href="./styles/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+</head>
+<body>
+    <div class="row text-center">
+        <div class="md:col-6 md:offset-3">
+
+            <h1 class="fs-4xl fw-bolder text heading text-shadow">Flip The Coin</h1>
+            <p class="subtitle">Press the coin or the button to flip the coin</p>
+            
+            <img class="img-coin center">
+            <h5 id="result" class="text-result"></h5>
+        </div>
+    </div>
+    <div class="d-flex justify-content-center">
+        <button onclick="clickButton()" class="btn btn-primary mt-5">RANDOM</button>
+    </div>
+</body>
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+<script>
+
+
+
+function clickButton() {
+    const random = Math.floor(Math.random() * 2);
+    random === 1 ? document.getElementById("result").innerText = "heads" : document.getElementById("result").innerText = "tails";
+}
+</script>
+</html>

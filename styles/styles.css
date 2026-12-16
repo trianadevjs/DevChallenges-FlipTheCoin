@@ -1,0 +1,38 @@
+body {
+    background-color: #404A65;
+}
+
+/* Heading Text */
+.heading {
+    color: white!important;
+}
+
+.text-shadow {
+    text-shadow: 2px 2px 0px #35383f!important;
+    -webkit-text-stroke-width: 5px!important;
+    -webkit-text-stroke-color: #35383f!important;
+}
+
+/* Subtitle Text */
+.subtitle {
+    color: #9AA0AE;
+}
+
+/* Button */
+button {
+    background-color: #3b82f6;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.button-shadow {
+    box-shadow: 0px 4px 0px 0px #23649b;
+}
+
+/* Coin */
+img {
+    content: url('../img/coin.png');
+    width: 30%;
+}
