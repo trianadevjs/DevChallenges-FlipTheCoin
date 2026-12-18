@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="icon" href="resources/favicon.ico" type="image/x-icon" sizes="96x96" />
+  <link rel="stylesheet" href="./styles/style.css">
+
+  <title>Flip the coin | devChallenges.io</title>
+
+  <!--You are welcome to delete these styles or modify them in your own stylesheet -->
+</head>
+
+<body>
+
+  <div class="row">
+    <h1 class="text-title text-white mb">Flip the coin</h1>
+
+    <p class="text-white">Press the coin or the button to flip the coin</p>
+
+    <img id="imgCoin" onclick="flipCoin()" class="imgCoin mb" src="./resources/heads.svg" alt="coin">
+
+    <img src="./resources/shadow.svg" alt="shadow">
+
+    <p class="text-white mb" id="result">Heads</p>
+
+    <button onclick="flipCoin()" class="mb">RANDOM</button>
+
+  </div>
+
+  <footer>
+
+    <div class="author-info">
+      Coded by <a href="#" class="author-link">Antonio Triana</a> | Challenge by
+      <a href="https://www.devchallenges.io?ref=challenge" target="_blank">devChallenges.io</a>.
+    </div>
+  </footer>
+</body>
+<script>
+  function flipCoin() {
+    const result = Math.random() < 0.5 ? "Heads" : "Tails";
+    const imgCoin = document.getElementById("imgCoin");
+    if (result === "Heads") {
+      imgCoin.src = "./resources/heads.svg";
+    } else {
+      imgCoin.src = "./resources/tails.svg";
+    }
+    document.querySelector("#result").textContent = result;
+  }
+</script>
+
+</html>
